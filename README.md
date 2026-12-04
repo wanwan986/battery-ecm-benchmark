@@ -4,7 +4,7 @@ This repository accompanies the article
 
 > *The identification pipeline decides whether method rankings for battery equivalent-circuit models transfer across temperature: a factor-toggle benchmark study on eleven public lithium-ion cells*
 
-It contains the identification code, the records it was run on, and the table of every identification run of the article (51,150 runs: 10,890 of the reference pipeline, from eleven identification configurations, eleven cells, three temperatures and 30 seeds, and 40,260 of the variants of the factor-toggle test).
+It contains the identification code, the records it was run on, and the table of every identification run of the article .
 
 ## Contents
 
